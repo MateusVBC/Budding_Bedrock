@@ -3,12 +3,66 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexRemoved" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="7067b428-bb06-4a28-b7e1-72b5a51db1b1" name="Changes" comment="" />
+    <list default="true" id="7067b428-bb06-4a28-b7e1-72b5a51db1b1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules/mine_mod.main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules/mine_mod.test.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/block/ModBlocks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/block/custom/BuddingBedrockBlock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/datagen/DataGenerators.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/datagen/ModBlockStateProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/datagen/ModBlockTagProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/datagen/ModWorldGenProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/item/ModCreativeModeTabs.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/item/ModItems.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/tags/worldgen/biome/surface_desert.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/worldgen/ModBiomeModifiers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/worldgen/ModConfiguredFeatures.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/worldgen/ModOrePlacement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/worldgen/ModPlacedFeatures.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/worldgen/placement/ModPlacementModifiers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/worldgen/placement/SurfaceBiomeFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/blockstates/raw_shard_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/blockstates/shard_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/lang/en_us.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/models/block/raw_shard_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/models/block/shard_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/models/item/raw_shard.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/models/item/raw_shard_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/models/item/shard.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/budding_bedrock/models/item/shard_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/data/budding_bedrock/worldgen/biome_modifier/add_ore_on_bedrock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/data/budding_bedrock/worldgen/configured_feature/ore_on_bedrock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/data/budding_bedrock/worldgen/configured_feature/surface_deserts.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gradle.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/crash-reports/crash-2025-08-12_23.13.18-fml.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/crash-reports/crash-2025-08-12_23.14.47-fml.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/crash-reports/crash-2025-08-12_23.16.29-fml.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-1.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-1.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-2.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-3.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/latest.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/latest.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/options.txt" beforeDir="false" afterPath="$PROJECT_DIR$/run/options.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/net/creatorma/buddingbedrock/BuddingBedrock.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/creatorma/budding_bedrock/BuddingBedrock.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
   </component>
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
@@ -46,43 +100,103 @@
       </state>
     </system>
   </component>
-  <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/src/main/java/com/example/examplemod/Config.java" root0="SKIP_INSPECTION" />
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
   </component>
-  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
-  <component name="KubernetesApiProvider"><![CDATA[{
-  "isMigrated": true
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;MateusVBC&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/MateusVBC/Budding_Bedrock.git&quot;,
+    &quot;accountId&quot;: &quot;4a648973-c36f-4b65-aec5-a94188ad250c&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-recomp.jar!/net/minecraft/world/level/block/AmethystClusterBlock.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/core/registries/Registries.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/data/worldgen/features/OreFeatures.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/tags/BiomeTags.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/biome/Biomes.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/block/AmethystBlock.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/block/AmethystClusterBlock.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/block/Block.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/block/state/BlockBehaviour.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/levelgen/GenerationStep.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/levelgen/placement/BiomeFilter.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraft/world/level/levelgen/placement/RarityFilter.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraftforge/common/Tags.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$USER_HOME$/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.06.26-1.20.1-sources.jar!/net/minecraftforge/common/world/ForgeBiomeModifiers.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
 }</component>
   <component name="ProjectId" id="31A7IYHr0pIU2pboVJ2svOz4dWE" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.Download Sources.executor": "Run",
-    "Gradle.mine mod [runClient].executor": "Run",
-    "Gradle.mine mod.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_directory_selection": "C:/Users/expud/projects/mine mod/src/main/java",
-    "last_opened_file_path": "C:/Users/expud/projects/mine mod/src/main/java/com/mavini/infiniteBedrock",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Build mine mod.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.mine mod [:cpw.mods.bootstraplauncher.BootstrapLauncher.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.mine mod [:prepareRunClientCompile].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.mine mod [createMcpToSrg].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.mine mod [runClient].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.mine mod [runData].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.mine mod.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_directory_selection&quot;: &quot;C:/Users/expud/projects/mine mod/src/main/java&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/expud/projects/mine mod/src/main/resources/assets/budding_bedrock/models/item&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.tabs&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\expud\projects\mine mod\src\main\java\com\mavini\infiniteBedrock" />
+      <recent name="C:\Users\expud\projects\mine mod\src\main\resources\assets\budding_bedrock\models\item" />
+      <recent name="C:\Users\expud\projects\mine mod\src\main\resources\assets\budding_bedrock\models\block" />
+      <recent name="C:\Users\expud\projects\mine mod\src\main\resources\assets\budding_bedrock\blockstates" />
+      <recent name="C:\Users\expud\projects\mine mod\src\main\resources\assets\budding_bedrock\textures" />
+      <recent name="C:\Users\expud\projects\mine mod\src\main\resources\assets\buddingbedrock\textures" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="net.creatorma.budding_bedrock.datagen" />
     </key>
   </component>
   <component name="RunAnythingCache">
@@ -97,7 +211,7 @@
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
         <option name="externalSystemIdString" value="GRADLE" />
-        <option name="scriptParameters" />
+        <option name="scriptParameters" value="--debug" />
         <option name="taskDescriptions">
           <list />
         </option>
@@ -114,20 +228,44 @@
       <RunAsTest>false</RunAsTest>
       <method v="2" />
     </configuration>
+    <configuration name="mine mod [runData]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="runData" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
         <item itemvalue="Gradle.mine mod [runClient]" />
+        <item itemvalue="Gradle.mine mod [runData]" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.27812.49" />
-        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.27812.49" />
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.23892.409" />
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-IU-252.23892.409" />
       </set>
     </attachedChunks>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="7067b428-bb06-4a28-b7e1-72b5a51db1b1" name="Changes" comment="" />
@@ -137,11 +275,33 @@
       <updated>1754954943831</updated>
       <workItem from="1754954945893" duration="173000" />
       <workItem from="1754955309586" duration="6579000" />
-      <workItem from="1755046960653" duration="4337000" />
+      <workItem from="1755046960653" duration="13173000" />
+      <workItem from="1755110370671" duration="11996000" />
+      <workItem from="1755187283483" duration="1136000" />
+      <workItem from="1755189472910" duration="1228000" />
+      <workItem from="1755213816287" duration="4139000" />
+      <workItem from="1755532818873" duration="5902000" />
+      <workItem from="1755622421081" duration="1374000" />
+      <workItem from="1755624722922" duration="24000" />
+      <workItem from="1755730511144" duration="6972000" />
+      <workItem from="1756223257568" duration="10232000" />
+      <workItem from="1756406079734" duration="3324000" />
+      <workItem from="1756837816264" duration="1613000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

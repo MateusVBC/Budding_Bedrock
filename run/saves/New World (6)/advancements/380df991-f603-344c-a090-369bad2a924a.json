@@ -1,0 +1,17 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-08-14 21:13:55 -0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:river": "2025-08-14 21:14:35 -0300",
+      "minecraft:dripstone_caves": "2025-08-14 21:14:08 -0300",
+      "minecraft:forest": "2025-08-14 21:14:04 -0300"
+    },
+    "done": false
+  },
+  "DataVersion": 3465
+}

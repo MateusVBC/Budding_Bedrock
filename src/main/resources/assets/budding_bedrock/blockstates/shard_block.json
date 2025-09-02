@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "budding_bedrock:block/bedrock_block"
+    }
+  }
+}

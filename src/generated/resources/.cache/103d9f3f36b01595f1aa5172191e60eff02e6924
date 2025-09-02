@@ -1,0 +1,4 @@
+// 1.20.1	2025-09-02T15:52:51.1232961	Registries
+acfefcdc6378670c015b8bbe322e606333f0f338 data/budding_bedrock/forge/biome_modifier/add_budding_bedrock.json
+80ac71bdf1d2e60d11fd9b188adee6016f475c2b data/budding_bedrock/worldgen/configured_feature/budding_bedrock.json
+d81d228cfbfff8c8edb89d18695a08ccd2b66793 data/budding_bedrock/worldgen/placed_feature/budding_bedrock_placed.json

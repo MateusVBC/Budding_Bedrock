@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "budding_bedrock:ore_on_bedrock_in_surface_desert"
+  ],
+  "step": "UNDERGROUND_ORES"
+}

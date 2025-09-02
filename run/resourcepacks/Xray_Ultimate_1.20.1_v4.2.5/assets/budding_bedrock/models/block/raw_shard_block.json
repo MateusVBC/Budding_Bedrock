@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures":{
+    "all": "budding_bedrock:block/raw_shard_block"
+  }
+}
